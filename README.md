@@ -1,6 +1,8 @@
 # Aurelia Vale — The Sunken Crown
 
 ![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/qq297154117/aurelia-vale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/qq297154117/aurelia-vale/reward.svg)
 
 Entry for the [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000) bounty on make.fun.
 
